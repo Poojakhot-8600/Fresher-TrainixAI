@@ -493,7 +493,7 @@ const TrainingPage = () => {
 
     setLoadingDay(true);
     try {
-      console.log(`[Quiz Webhook] Fetching quiz for: ${selectedDay.title}`);
+      console.log(`[Quiz Webhook] Fetching quiz for: ${selectedDay.title}`) ;
       const response = await fetch(`${import.meta.env.VITE_WEBHOOK_URL}quiz`, {
         method: "POST",
         headers: {
